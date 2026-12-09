@@ -31834,7 +31834,7 @@ Sengkawang */
   text-decoration: none;
   letter-spacing: 0px;
   font-family: "Cormorant Garamond";
-  font-style: normal;
+  font-style: italic;
   font-weight: 700;
 }
 
@@ -32875,7 +32875,7 @@ Merbah Kapur */
   text-decoration: none;
   letter-spacing: 0px;
   font-family: "Cormorant Garamond";
-  font-style: normal;
+  font-style: italic;
   font-weight: 700;
 }
 
@@ -34649,4 +34649,8 @@ A Living Nature */
 .shape.circle,
 [class*="ellipse-"] {
   border-radius: 50%;
+}
+.group-11a494229200,
+.group-11a494229200 * {
+  cursor: pointer;
 }
