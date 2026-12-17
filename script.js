@@ -1,3 +1,7 @@
-document.querySelector('.group-11a494229200').addEventListener('click', function () {
-  window.open('https://www.gamudaland.com.my/gamudanxt', '_blank', 'noopener,noreferrer');
-});
+const natureBtn = document.querySelector('.group-190cafb4ed31');
+
+if (natureBtn) {
+  natureBtn.addEventListener('click', function () {
+    window.open('https://www.gamudaland.com.my/gamudanxt', '_blank', 'noopener,noreferrer');
+  });
+}
